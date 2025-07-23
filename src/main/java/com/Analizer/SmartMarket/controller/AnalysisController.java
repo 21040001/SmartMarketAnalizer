@@ -44,7 +44,7 @@ public class AnalysisController {
     }
     
     @GetMapping("/chat")
-    public String chattingMethod(String message) { 
+    public String chattingMethod(@RequestParam String message) { 
     	return chatService.chattingMethod(message);
     }
 }
